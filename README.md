@@ -28,6 +28,10 @@ as to be presented in Odyssey 2026: The Speaker and Language Recognition Worksho
 
 To run the notebook, you can download the data file (`trial_data_clean.xlsx`) from Zenodo and place it in the same directory as the notebook before running.
 
+```
+Erscoi, L., & Kinnunen, T. (2026). [Dataset] "I Hear, Therefore I Trust" - Trial-level evaluation data from a synthetic speech detection study (1.0) [Data set]. Odyssey 2026: The Speaker and Language Recognition Workshop, Lisbon, Portugal. Zenodo. https://doi.org/10.5281/zenodo.20383081
+```
+
 
 ## Requirements
 
@@ -127,7 +131,7 @@ These are set at the top of the notebook and can be varied to reproduce sensitiv
 If you use this code or dataset, please cite the manuscript:
 
 ```
-[to add manuscript]
+Erscoi, L., & Kinnunen, T. (2026). I hear, therefore I trust: A socio-technical investigation of humans as synthetic speech detectors. arXiv preprint arXiv:2605.28064. https://arxiv.org/abs/2605.28064
 ```
 
 The LlamaPartialSpoof corpus used for stimulus material:
